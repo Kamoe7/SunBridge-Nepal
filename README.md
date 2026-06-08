@@ -73,9 +73,9 @@ ollama pull mistral
 Then:
 
 ```bash
-git clone <repo-url>
+git clone  https://github.com/Kamoe7/SunBridge-Nepal.git
 cd sunbridge-nepal
-pip install -r requirements.txt
+pip install -r requirement.txt
 python main.py
 ```
 
